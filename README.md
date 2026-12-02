@@ -51,20 +51,6 @@ Key contributions included:
 
 ![Founder communication](images/Wannapanda%20appointment%20dm.png)
 
-![Founder chat](images/Wannapanda%20founder%20chat.png)
-
-
----
-
-## Community Recognition
-
-![Founder gratitude](images/Wannapanda%20founder%20gratitude.png)
-
-![Community commendation](images/commendation.png)
-
-![Community recognition](images/Commendation%20from%20aries%20icircles.png)
-
-![Best team proof](images/best%20team%20proof.png)
 
 ---
 
@@ -75,7 +61,6 @@ Key contributions included:
 ![Founder chat](images/Modclub%20founder%20chat.png)
 
 ![Moderator roles](images/My%20roles%20in%20Lacoste.png)
-
 
 
 ---
