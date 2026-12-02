@@ -45,37 +45,19 @@ Key contributions included:
 • Managing partnership announcements and engagement activities  
 • Supporting community growth through collaborative marketing initiatives
 
----
 
-## Founder Communication
-
+## Admin Roles & Proof 
 ![Founder communication](images/Wannapanda%20appointment%20dm.png)
-
-
----
-
-## Moderator & Admin Roles
 
 ![Admin role](images/Modclub%20admin.png)
 
-![Founder chat](images/Modclub%20founder%20chat.png)
-
 ![Moderator roles](images/My%20roles%20in%20Lacoste.png)
-
-
----
-
-## Community Engagement
 
 ![Discussion](images/Discussion%20with%20safran.png)
 
 ![IC Gallery](images/ICGallery%20Plethora.png)
 
 ![Founder discussion](images/Plethora%20icgallery%20founder.png)
-
----
-
-## Ambassador Role
 
 ![Ambassador role](images/Icircle%20Ambassador.png)
 
