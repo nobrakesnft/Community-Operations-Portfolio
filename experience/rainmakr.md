@@ -2,7 +2,6 @@
 
 **Engagement:** December 2024 – May 2026  
 **Role:** Community Manager  
-**Organisation:** RainMakr
 
 ## Overview
 
