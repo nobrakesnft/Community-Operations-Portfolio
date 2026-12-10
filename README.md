@@ -84,13 +84,13 @@ Detailed examples of my work across community infrastructure, security, engageme
 
 ## Tools & Platforms
 
-**Community Platforms:** Discord, Telegram, Reddit
+**Community Platforms:** Discord, Telegram, Reddit (familiar)
 
-**Social Media Platforms:** X (Twitter), Instagram
+**Social Media Platforms:** X (Twitter), Instagram (Familiar)
 
 **Community Management Tools:** MEE6, Dyno, Alphabot
 
-**Technical & AI Tools:** GitHub, Supabase, Python, Node.js, AI-assisted development tools
+**Technical & AI Tools:** GitHub, chatgpt, claude and AI-assisted development tools
 
 ## Professional Links
 
