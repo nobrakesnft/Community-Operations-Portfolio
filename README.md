@@ -11,60 +11,25 @@ Throughout my experience, I have progressed from moderation roles into administr
 
 I also have a growing interest in AI automation, technical tools, with hands-on experience building projects designed to improve community support and operational workflows.
 
+
 ## Professional Experience
 
-### RainMakr — Community Manager
-**December 2024 – May 2026**
+### Selected Community Management Experience
 
-- Managed day-to-day community operations and Discord administration.
-- Recruited and coordinated a moderator.
-- Managed server configuration, channel permissions, role structures, and security.
-- Developed community engagement ideas and collaborated with the team to plan and execute campaigns.
-- Drafted and published community announcements, subject to team review where required.
-- Coordinated giveaways, partnerships, and cross-community collaborations.
-- Managed communication between community members and the project team, escalating concerns requiring team attention.
+- **RainMakr — Community Manager** | December 2024 – May 2026  
+  [View Experience](experience/rainmakr.md)
 
-### SuiPad — Moderator → Community Manager
-**December 2022 – July 2024**
+- **SuiPad — Moderator → Community Manager** | December 2022 – July 2024  
+  [View Experience](experience/suipad.md)
 
-- Joined initially as a moderator and progressed to Community Manager after approximately three months.
-- Earned the team's trust by identifying and helping resolve significant server permission and security issues.
-- Recruited and coordinated two moderators.
-- Managed community operations, moderation, and Discord server administration.
-- Supported community campaigns, giveaways, and partnership activities.
-- Conducted outreach to projects for collaborations and coordinated winner information and partner communications.
-- Served as a communication link between the community and the project team.
+- **WannaPanda — Moderator → Administrator → Community Manager** | 2021  
+  [View Experience](experience/wannapanda.md)
 
-### Brainless Spikes — Community Moderator
-**September 2022 – March 2023**
+- **Brainless Spikes — Community Moderator** | September 2022 – March 2023  
+  [View Experience](experience/brainless-spikes.md)
 
-- Supported day-to-day community operations and Discord moderation.
-- Worked under the direct supervision of the project's founder.
-- Received a written recommendation from the founder recognising my work ethic, organisation, professionalism, and contribution to daily operations.
-
-*Engagement ended following the project's closure.*
-
-### IC Gallery — Moderator → Admin → Head Moderator
-**October 2021 – 2022**
-
-- Progressed through moderation, administrative, and head moderator responsibilities.
-- Supported community moderation and operational activities.
-- Took on increased responsibility for moderation and community coordination.
-
-### WannaPanda — Moderator → Admin → Community Manager
-**2021**
-
-- Progressed through moderation and administrative roles into Community Management.
-- Entrusted by the project founder with custody of an operational wallet containing over 20 ETH.
-- Managed operational payments, including moderator compensation and contest prize distributions.
-- Maintained accountability and records for funds entrusted to me, ensuring payments were properly tracked.
-- Supported operations within a community of over 60,000 members.
-- Contributed to the operations of an NFT project that successfully sold out its 10,000-piece collection.
-
-### ModClub — Community Manager
-
-- Supported community management and Discord server setup.
-- Assisted with community organisation and server administration.
+- **IC Gallery — Moderator → Admin → Head Moderator** | October 2021 – 2022  
+  [View Experience](experience/ic-gallery.md)
 
 ## Core Competencies
 
