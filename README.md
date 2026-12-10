@@ -90,7 +90,7 @@ Detailed examples of my work across community infrastructure, security, engageme
 
 **Community Management Tools:** MEE6, Dyno, Alphabot
 
-**Technical & AI Tools:** GitHub, chatgpt, claude and AI-assisted development tools
+**Technical & AI Tools:** GitHub, chatgpt, claude, AI-assisted development tools
 
 ## Professional Links
 
