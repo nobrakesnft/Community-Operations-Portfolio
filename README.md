@@ -73,6 +73,10 @@ Alongside my community operations experience, I have been developing practical t
 
 These projects reflect my growing interest in automation, AI tools, and practical technical problem-solving.
 
+ ## Case Studies
+- [SuiPad – Discord Infrastructure & Security](case-studies/suipad-discord-security.md)
+
+
 ## Tools & Platforms
 
 **Community Platforms:** Discord, Telegram, Reddit
