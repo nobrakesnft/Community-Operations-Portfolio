@@ -1,7 +1,7 @@
 # SuiPad — Community Manager
 
 **Engagement:** December 2022 – July 2024  
-**Career progression:** Moderator → Community Manager
+**Role:** Moderator → Community Manager
 
 ## Overview
 
