@@ -49,12 +49,12 @@ I also have a growing interest in AI automation, technical tools, with hands-on 
 - Winner information tracking and partner coordination
 
 ### Financial & Operational Administration
-
-- Community Treasury Administration
-- Operational Fund Custody and Accountability
-- Moderator Compensation Coordination
-- Contest and Reward Disbursements
-- Financial Record-Keeping and Reconciliation
+- Operational Wallet Administration
+- Operational Expense Management
+- Transaction Documentation and Record-Keeping
+- Moderator Payment Coordination
+- Contest and Reward Coordination
+- Operational Fund Accountability
 
 **Team & Operational Management**
 - Community-to-team communication
