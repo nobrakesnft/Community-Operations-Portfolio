@@ -73,8 +73,13 @@ Alongside my community operations experience, I have been developing practical t
 
 These projects reflect my growing interest in automation, AI tools, and practical technical problem-solving.
 
- ## Case Studies
+## Case Studies
+
+Detailed examples of my work across community infrastructure, security, engagement, partnerships and operational management.
+
 - [SuiPad – Discord Infrastructure & Security](case-studies/suipad-discord-security.md)
+- [Community Campaigns & Partnership Development](case-studies/community-campaigns-partnerships.md)
+- [WannaPanda – Operational Fund Management & Accountability](case-studies/wannapanda-operational-fund-management.md)
 
 
 ## Tools & Platforms
