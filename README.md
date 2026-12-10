@@ -68,10 +68,10 @@ I also have a growing interest in AI automation, technical tools, with hands-on 
 Alongside my community operations experience, I have been developing practical technical projects:
 
 - **DocBot:** An AI-powered documentation assistant designed to help Web3 communities answer questions using project documentation across Discord and Telegram.
-- **DealPact:** An under-development Telegram-native crypto escrow project.
+- **DealPact:** A Telegram-native crypto escrow project with a functional prototype that has been tested.
 - **Scout AI:** An AI-assisted tool for discovering and analysing trending GitHub repositories and generating product ideas.
 
-These projects reflect my growing interest in automation, AI tools, and practical technical problem-solving.
+These projects were made by me and were tested and working when it was built but not actively maintained at the moment, they reflect my growing interest in automation, AI tools, and practical technical problem-solving.
 
 ## Case Studies
 
@@ -99,4 +99,4 @@ Detailed examples of my work across community infrastructure, security, engageme
 
 ---
 
-*This portfolio presents selected community operations experience and technical projects. Further project details and case studies will be added as the portfolio develops.*
+*This portfolio presents selected professional experience, operational contributions, case studies and technical projects. It will be updated as I continue developing my skills and documenting additional work.*
