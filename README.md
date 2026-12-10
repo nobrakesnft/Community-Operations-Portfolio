@@ -71,7 +71,7 @@ Alongside my community operations experience, I have been developing practical t
 - **DealPact:** A Telegram-native crypto escrow project with a functional prototype that has been tested.
 - **Scout AI:** An AI-assisted tool for discovering and analysing trending GitHub repositories and generating product ideas.
 
-These projects were made by me and were tested and working when it was built but not actively maintained at the moment, they reflect my growing interest in automation, AI tools, and practical technical problem-solving.
+These projects were tested and working but not actively maintained at the moment, they reflect my growing interest in automation, AI tools, and practical technical problem-solving.
 
 ## Case Studies
 
